@@ -7,8 +7,8 @@ Developing autonomous agents to navigate and complete Super Mario stages using r
 This project explores evolutionary computation for autonomous gameplay in a Java-based Super Mario environment. 
 
 <p align="center">
-  <img src="gameplay2.png" width="48%" />
   <img src="gameplay1.png" width="48%" />
+  <img src="gameplay2.png" width="48%" />
 </p>
 
 ### Rule-Based Agents
@@ -29,7 +29,7 @@ Trained agents through evolutionary optimization, experimenting with different f
 - **Stage-specific optimization:** Designing fitness functions based on environmental characteristics.
 - **Performance optimization:** Prioritizing stage completion before optimizing completion time.
 
-## Key Findings
+## Key Takeaways
 
 - Adaptive mutation can encourage exploration when evolutionary progress stagnates.
 - Simpler fitness functions can outperform more complex ones.
