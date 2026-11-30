@@ -6,6 +6,11 @@ Developing autonomous agents to navigate and complete Super Mario stages using r
 
 This project explores evolutionary computation for autonomous gameplay in a Java-based Super Mario environment. 
 
+<p align="center">
+  <img src="gameplay2.png" width="48%" />
+  <img src="gameplay1.png" width="48%" />
+</p>
+
 ### Rule-Based Agents
 
 Implemented agents with manually designed decision-making strategies for:
